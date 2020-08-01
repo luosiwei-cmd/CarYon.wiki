@@ -22,4 +22,6 @@
 
 ### 贡献相关
 
+[如何做出贡献](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%A6%82%E4%BD%95%E5%81%9A%E5%87%BA%E8%B4%A1%E7%8C%AE)
+
 [感谢榜单](https://github.com/luosiwei-cmd/CarYon/wiki/%E6%84%9F%E8%B0%A2%E6%A6%9C%E5%8D%95)
