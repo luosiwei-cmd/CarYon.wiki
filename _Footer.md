@@ -1,1 +1,1 @@
-CarYon made by luosw, licensed under ISC Lincense.
+CarYon is made by luosw, licensed under ISC Lincense.
