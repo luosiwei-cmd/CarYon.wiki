@@ -22,6 +22,8 @@
 
 [二次三项式 Quadratic trinomial](https://github.com/luosiwei-cmd/CarYon/wiki/%E4%BA%8C%E6%AC%A1%E4%B8%89%E9%A1%B9%E5%BC%8F-Quadratic-trinomial)
 
+[圆 Circle](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%9C%86-Circle)
+
 #### 程序对拍
 
 [对拍程序](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AF%B9%E6%8B%8D%E7%A8%8B%E5%BA%8F)
