@@ -1,4 +1,4 @@
-### 前言
+#### 前言
 
 [HOME](https://github.com/luosiwei-cmd/CarYon/wiki)
 
@@ -6,21 +6,23 @@
 
 [安装 CarYon](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AE%89%E8%A3%85-CarYon)
 
-### 数据生成
+#### 数据生成
 
 [制作输入输出文件](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%B6%E4%BD%9C%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6)
 
 [制作随机数](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%B6%E4%BD%9C%E9%9A%8F%E6%9C%BA%E6%95%B0)
 
-### 程序对拍
+[其他随机函数](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%85%B6%E4%BB%96%E9%9A%8F%E6%9C%BA%E5%87%BD%E6%95%B0)
+
+#### 程序对拍
 
 [对拍程序](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AF%B9%E6%8B%8D%E7%A8%8B%E5%BA%8F)
 
-### 高级功能
+#### 高级功能
 
 [数学库](https://github.com/luosiwei-cmd/CarYon/wiki/%E6%95%B0%E5%AD%A6%E5%BA%93)
 
-### 贡献相关
+#### 贡献相关
 
 [如何做出贡献](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%A6%82%E4%BD%95%E5%81%9A%E5%87%BA%E8%B4%A1%E7%8C%AE)
 
