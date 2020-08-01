@@ -14,6 +14,10 @@
 
 [其他随机函数](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%85%B6%E4%BB%96%E9%9A%8F%E6%9C%BA%E5%87%BD%E6%95%B0)
 
+[工具函数](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%B7%A5%E5%85%B7%E5%87%BD%E6%95%B0)
+
+[常用常数](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%B8%B8%E7%94%A8%E5%B8%B8%E6%95%B0)
+
 #### 程序对拍
 
 [对拍程序](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AF%B9%E6%8B%8D%E7%A8%8B%E5%BA%8F)
