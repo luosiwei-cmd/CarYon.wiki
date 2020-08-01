@@ -18,6 +18,8 @@
 
 [常用常数](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%B8%B8%E7%94%A8%E5%B8%B8%E6%95%B0)
 
+[分数 Fraction](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%86%E6%95%B0-Fraction)
+
 #### 程序对拍
 
 [对拍程序](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AF%B9%E6%8B%8D%E7%A8%8B%E5%BA%8F)
