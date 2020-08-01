@@ -24,6 +24,8 @@
 
 [圆 Circle](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%9C%86-Circle)
 
+[质数 Prime](https://github.com/luosiwei-cmd/CarYon/wiki/%E8%B4%A8%E6%95%B0-Prime)
+
 #### 程序对拍
 
 [对拍程序](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AF%B9%E6%8B%8D%E7%A8%8B%E5%BA%8F)
