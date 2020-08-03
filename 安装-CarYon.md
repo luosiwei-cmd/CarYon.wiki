@@ -11,13 +11,13 @@ $ npm install datamaker-caryon --save
 
 安装这个数据生成器的稳定版本。
 
-### GitHub仓库（最新版本，推荐）
+## GitHub仓库（最新版本，release为稳定版本，推荐）
 
 https://github.com/luosiwei-cmd/caryon
 
 大家记得star一下哦~
 
-### exe安装（稳定版本）
+## exe安装（稳定版本）
 
 
 访问 http://luosw.fun/caryon/caryon-setup.exe 下载安装包，运行安装包，在安装目录（默认为 C://Program Files(x86)/CarYon）就可以找到对应的 `caryon.h` 文件。
