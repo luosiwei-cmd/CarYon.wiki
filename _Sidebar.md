@@ -36,7 +36,19 @@
 
 [图和树 Graph and tree](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%9B%BE%E5%92%8C%E6%A0%91-Graph-and-tree)
 
-[仅编写配置文件生成数据](https://github.com/luosiwei-cmd/CarYon/wiki/%E4%BB%85%E7%BC%96%E5%86%99%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E7%94%9F%E6%88%90%E6%95%B0%E6%8D%AE)
+#### 仅编写配置文件生成数据
+
+[前言](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%89%8D%E8%A8%80)
+
+[基本步骤](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%9F%BA%E6%9C%AC%E6%AD%A5%E9%AA%A4)
+
+[配置文件基本写法](https://github.com/luosiwei-cmd/CarYon/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E5%9F%BA%E6%9C%AC%E5%86%99%E6%B3%95)
+
+[解释配置文件时解释器传递信息](https://github.com/luosiwei-cmd/CarYon/wiki/%E8%A7%A3%E9%87%8A%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%97%B6%E8%A7%A3%E9%87%8A%E5%99%A8%E4%BC%A0%E9%80%92%E4%BF%A1%E6%81%AF)
+
+[变量操作](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%8F%98%E9%87%8F%E6%93%8D%E4%BD%9C)
+
+[循环与分支](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%BE%AA%E7%8E%AF%E4%B8%8E%E5%88%86%E6%94%AF)
 
 #### 贡献相关
 
