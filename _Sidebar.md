@@ -28,7 +28,9 @@
 
 #### 程序对拍
 
-[对拍程序](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AF%B9%E6%8B%8D%E7%A8%8B%E5%BA%8F)
+[制作对拍文件](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%B6%E4%BD%9C%E5%AF%B9%E6%8B%8D%E6%96%87%E4%BB%B6)
+
+[查看对拍结果](https://github.com/luosiwei-cmd/CarYon/wiki/%E6%9F%A5%E7%9C%8B%E5%AF%B9%E6%8B%8D%E7%BB%93%E6%9E%9C)
 
 #### 高级功能
 
