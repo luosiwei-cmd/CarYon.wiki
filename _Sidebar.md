@@ -32,7 +32,9 @@
 
 [查看对拍结果](https://github.com/luosiwei-cmd/CarYon/wiki/%E6%9F%A5%E7%9C%8B%E5%AF%B9%E6%8B%8D%E7%BB%93%E6%9E%9C)
 
-[更换自带对拍模式 使用 Special Judge](https://github.com/luosiwei-cmd/CarYon/wiki/%E6%9B%B4%E6%8D%A2%E8%87%AA%E5%B8%A6%E5%AF%B9%E6%8B%8D%E6%A8%A1%E5%BC%8F-%E4%BD%BF%E7%94%A8-Special-Judge)
+[更换自带对拍模式](https://github.com/luosiwei-cmd/CarYon/wiki/%E6%9B%B4%E6%8D%A2%E8%87%AA%E5%B8%A6%E5%AF%B9%E6%8B%8D%E6%A8%A1%E5%BC%8F)
+
+[使用 Special Judge](https://github.com/luosiwei-cmd/CarYon/wiki/%E4%BD%BF%E7%94%A8-Special-Judge)
 
 #### 高级功能
 
