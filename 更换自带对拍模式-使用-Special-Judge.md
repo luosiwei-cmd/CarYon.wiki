@@ -1,4 +1,4 @@
-# 更换对拍模式/使用 Special Judge
+# 更换自带对拍模式 使用 Special Judge
 
 ## 更换对拍模式
 
