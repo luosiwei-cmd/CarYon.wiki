@@ -1,4 +1,4 @@
-### 前言
+#### 前言
 
 [HOME](https://github.com/luosiwei-cmd/CarYon/wiki)
 
@@ -6,7 +6,7 @@
 
 [安装 CarYon](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AE%89%E8%A3%85-CarYon)
 
-### 数据生成
+#### 数据生成
 
 [制作输入输出文件](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%B6%E4%BD%9C%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6)
 
@@ -26,7 +26,7 @@
 
 [质数 Prime](https://github.com/luosiwei-cmd/CarYon/wiki/%E8%B4%A8%E6%95%B0-Prime)
 
-### 程序对拍
+#### 程序对拍
 
 [制作对拍文件](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%B6%E4%BD%9C%E5%AF%B9%E6%8B%8D%E6%96%87%E4%BB%B6)
 
@@ -36,7 +36,7 @@
 
 [使用 Special Judge](https://github.com/luosiwei-cmd/CarYon/wiki/%E4%BD%BF%E7%94%A8-Special-Judge)
 
-### 高级功能
+#### 高级功能
 
 [数学库](https://github.com/luosiwei-cmd/CarYon/wiki/%E6%95%B0%E5%AD%A6%E5%BA%93)
 
@@ -56,7 +56,7 @@
 
 [解释配置文件时解释器传递信息](https://github.com/luosiwei-cmd/CarYon/wiki/%E8%A7%A3%E9%87%8A%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%97%B6%E8%A7%A3%E9%87%8A%E5%99%A8%E4%BC%A0%E9%80%92%E4%BF%A1%E6%81%AF)
 
-### 贡献相关
+#### 贡献相关
 
 [如何做出贡献](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%A6%82%E4%BD%95%E5%81%9A%E5%87%BA%E8%B4%A1%E7%8C%AE)
 
