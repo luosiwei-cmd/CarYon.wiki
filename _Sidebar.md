@@ -6,6 +6,8 @@
 
 [安装 CarYon](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AE%89%E8%A3%85-CarYon)
 
+[CarYon 中的文件和文件夹作用](https://github.com/luosiwei-cmd/CarYon/wiki/CarYon-%E4%B8%AD%E7%9A%84%E6%96%87%E4%BB%B6%E5%92%8C%E6%96%87%E4%BB%B6%E5%A4%B9%E4%BD%9C%E7%94%A8)
+
 #### 数据生成
 
 [制作输入输出文件](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%B6%E4%BD%9C%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6)
@@ -44,7 +46,7 @@
 
 #### 仅编写配置文件生成数据
 
-[前言](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%89%8D%E8%A8%80)
+[仅编写配置文件生成数据-前言](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%89%8D%E8%A8%80)
 
 [基本步骤](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%9F%BA%E6%9C%AC%E6%AD%A5%E9%AA%A4)
 
