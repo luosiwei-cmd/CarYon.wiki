@@ -42,6 +42,8 @@
 
 [数学库](https://github.com/luosiwei-cmd/CarYon/wiki/%E6%95%B0%E5%AD%A6%E5%BA%93)
 
+[几何库](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%87%A0%E4%BD%95%E5%BA%93)
+
 [图和树 Graph and tree](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%9B%BE%E5%92%8C%E6%A0%91-Graph-and-tree)
 
 #### 仅编写配置文件生成数据
