@@ -46,6 +46,8 @@
 
 [图和树 Graph and tree](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%9B%BE%E5%92%8C%E6%A0%91-Graph-and-tree)
 
+[CarYon 工作原理](https://github.com/luosiwei-cmd/CarYon/wiki/CarYon-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
+
 #### 仅编写配置文件生成数据
 
 [仅编写配置文件生成数据-前言](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%89%8D%E8%A8%80)
