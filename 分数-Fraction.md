@@ -2,14 +2,14 @@
 
 在 CarYon 中，有一个 class 叫做 `frac`，这就是分数。下面讲讲分数类的使用：
 
-分数类有两个变量，`son` 和 `mum`，分别代表分子和分母。
+分数类有两个变量，`son` 和 `mom`，分别代表分子和分母。
 
 例如：
 
 ```cpp
 frac fracexample;
 fracexample.son=3;
-fracexample.mum=4;
+fracexample.mom=4;
 ```
 
 下面是分数类的一些函数：
