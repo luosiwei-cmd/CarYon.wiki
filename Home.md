@@ -1,5 +1,7 @@
 # CarYon：一款基于C++的OI/ACM 比赛测试数据生成器
 
+# 请优先选择克隆本仓库，其他方式不保证为最新稳定版本
+
 ![img](https://img.shields.io/badge/Avatar-luosw-red.svg) ![img](https://img.shields.io/github/package-json/v/luosiwei-cmd/caryon) ![img](https://img.shields.io/npm/dm/datamaker-caryon) ![img](https://img.shields.io/npm/dt/datamaker-caryon) ![](https://img.shields.io/npm/l/datamaker-caryon) ![img](https://img.shields.io/npm/v/datamaker-caryon)
 
 在举办自己的OI比赛的时候，你有没有遇到过以下问题：
