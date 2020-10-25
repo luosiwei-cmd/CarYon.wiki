@@ -10,7 +10,7 @@ https://github.com/luosiwei-cmd/caryon
 
 ## npm安装（稳定版本，不推荐）
 
-可以去GitHub仓库下载最新版，链接在下一个标题那里，还可以在安装了node-js的前提下使用：
+在安装了 node-js 的前提下使用：
 
 ```shell
 $ npm install datamaker-caryon --save
