@@ -6,7 +6,7 @@
 
 [安装 CarYon](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%AE%89%E8%A3%85-CarYon)
 
-[CarYon 中的文件和文件夹作用](https://github.com/luosiwei-cmd/CarYon/wiki/CarYon-%E4%B8%AD%E7%9A%84%E6%96%87%E4%BB%B6%E5%92%8C%E6%96%87%E4%BB%B6%E5%A4%B9%E4%BD%9C%E7%94%A8)
+[CarYon 入门指南](https://github.com/luosiwei-cmd/CarYon/wiki/CarYon-%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97)
 
 #### 数据生成
 
