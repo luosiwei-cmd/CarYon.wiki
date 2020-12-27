@@ -19,7 +19,7 @@
 
 ## examples
 
-这个文件夹会存放一些使用的例子，分别是~~众所周知的 A+B Problem~~，[CF1A](https://codeforces.ml/problemset/problem/1/A)，和 [P1093](luogu.com.cn/problem/P1093)。
+这个文件夹会存放一些使用的例子，分别是~~众所周知的 A+B Problem~~，[CF1A](https://codeforces.ml/problemset/problem/1/A)，和 [P1093](https://luogu.com.cn/problem/P1093)。
 
 **在学习完下面的 Wiki 后，您可以通过此了解 CarYon 的简单实用**：
 - [制作输入输出文件](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%B6%E4%BD%9C%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E6%96%87%E4%BB%B6)
