@@ -20,13 +20,7 @@
 
 [常用常数](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%B8%B8%E7%94%A8%E5%B8%B8%E6%95%B0)
 
-[分数 Fraction](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%86%E6%95%B0-Fraction)
-
-[二次三项式 Quadratic trinomial](https://github.com/luosiwei-cmd/CarYon/wiki/%E4%BA%8C%E6%AC%A1%E4%B8%89%E9%A1%B9%E5%BC%8F-Quadratic-trinomial)
-
-[圆 Circle](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%9C%86-Circle)
-
-[质数 Prime](https://github.com/luosiwei-cmd/CarYon/wiki/%E8%B4%A8%E6%95%B0-Prime)
+[分数、二次三项式、素数和圆](https://github.com/luosiwei-cmd/CarYon/wiki/%E5%88%86%E6%95%B0%E3%80%81%E4%BA%8C%E6%AC%A1%E4%B8%89%E9%A1%B9%E5%BC%8F%E3%80%81%E7%B4%A0%E6%95%B0%E5%92%8C%E5%9C%86)
 
 #### 程序对拍
 
