@@ -1,6 +1,6 @@
 # 图和树 Graph and tree
 
-CarYon 支持建立图的功能。关于图生成测试样例的例子请查看 example 文件夹中的 Luogu P3366 文件夹，是[P3366](https://www.luogu.com.cn/problem/P3366)（最小生成树）的数据生成例子。
+CarYon 支持建立图的功能。**关于图生成测试样例的例子请查看 example 文件夹中的 Luogu P3366 文件夹，是[P3366](https://www.luogu.com.cn/problem/P3366)（最小生成树）的数据生成例子。**
 
 ## 建立一个图
 
