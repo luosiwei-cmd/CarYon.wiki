@@ -57,19 +57,19 @@ example.is_connect();
 这个函数返回一个布尔类型的值，代表图是否联通。
 
 ```cpp
-example=rand_dag(n,m,min,max,cyrand);
+example = rand_dag(n,m,min,max,cyrand);
 ```
 
 返回一个有向无环图。
 
 ```cpp
-example=rand_tree(n,k,min,max,cyrand);
+example = rand_tree(n,k,min,max,cyrand);
 ```
 
 返回一个 n 个点的 k 叉树。
 
 ```cpp
-example=connect_graph(n,m,min,max,cyrand);
+example = connect_graph(n,m,min,max,cyrand);
 ```
 
 制作一个随机连通图。
