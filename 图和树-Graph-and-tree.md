@@ -24,7 +24,7 @@ example.addedge(/*start*/,/*end*/,cyrand(/*min*/,/*max*/))
 ## 制作随机图
 
 ```cpp
-rand_graph(n,m,min,max,randfunc);
+rand_graph(n,m,min,max,cyrand);
 ```
 
 可以返回一张 `n `点 `m` 边边权在 `min` 到 `max` 之间的一张随机图。
@@ -52,19 +52,19 @@ example.output();
 输出这个图。
 
 ```cpp
-example=rand_dag(n,m,min,max,randfunc);
+example=rand_dag(n,m,min,max,cyrand);
 ```
 
 返回一个有向无环图。
 
 ```cpp
-example=rand_tree(n,k,min,max,randfunc);
+example=rand_tree(n,k,min,max,cyrand);
 ```
 
 返回一个 n 个点的 k 叉树。
 
 ```cpp
-example=connect_graph(n,m,min,max,randfunc);
+example=connect_graph(n,m,min,max,cyrand);
 ```
 
 制作一个随机连通图。
