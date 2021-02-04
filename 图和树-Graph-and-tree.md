@@ -32,7 +32,7 @@ rand_graph(n,m,min,max,cyrand);
 如果要把这生成的图赋值，直接：
 
 ```cpp
-example=rand_graph(n,m,min,max);
+example=rand_graph(n,m,min,max,cyrand);
 ```
 
 ## graph 类成员函数
@@ -68,3 +68,5 @@ example=connect_graph(n,m,min,max,cyrand);
 ```
 
 制作一个随机连通图。
+
+> **该函数目前有问题，请勿使用。**
